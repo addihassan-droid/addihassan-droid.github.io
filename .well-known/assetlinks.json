@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.addihassan_droid.twa",
+    "sha256_cert_fingerprints": ["03:8C:8B:47:39:CB:F4:BE:A2:D9:3B:F6:EC:D3:FA:7F:FA:6B:7D:77:8F:55:C5:95:E7:DA:57:A8:0C:7C:E4:8B"]
+  }
+}]
